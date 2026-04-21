@@ -1,2 +1,2 @@
 echo"Hello Project"
-Git is used for version control
+
